@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/calculadora-imc/static/css/main.20abcb2d.css",
+    "main.js": "/calculadora-imc/static/js/main.7c144be6.js",
+    "index.html": "/calculadora-imc/index.html",
+    "main.20abcb2d.css.map": "/calculadora-imc/static/css/main.20abcb2d.css.map",
+    "main.7c144be6.js.map": "/calculadora-imc/static/js/main.7c144be6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.20abcb2d.css",
+    "static/js/main.7c144be6.js"
+  ]
+}
